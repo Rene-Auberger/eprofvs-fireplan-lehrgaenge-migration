@@ -1,6 +1,6 @@
 # fireplan Datenimport Lehrgänge
 
-Python-Programm zum Import von Lehrgangsdaten von eprofvs nach fireplan.
+Python-Programm zum Import von Lehrgangsdaten von e-profvs nach fireplan.
 
 ## Schnellstart
 
@@ -11,8 +11,8 @@ Python-Programm zum Import von Lehrgangsdaten von eprofvs nach fireplan.
    ```
 
 2. **Dateien vorbereiten:**
-   - `input/stammdaten_lehrgaenge.xlsx` - Lehrgangskatalog aus eprofvs
-   - `input/mitglieder_lehrgaenge.xlsx` - Absolvierte Lehrgänge aus eprofvs
+   - `input/stammdaten_lehrgaenge.xlsx` - Lehrgangskatalog aus e-profvs
+   - `input/mitglieder_lehrgaenge.xlsx` - Absolvierte Lehrgänge aus e-profvs
    - `output/Personaldaten - fireplan Datenübernahme Baden-Württemberg.xlsx` - fireplan Vorlage
 
 3. **Import ausführen:**
@@ -30,7 +30,7 @@ Python-Programm zum Import von Lehrgangsdaten von eprofvs nach fireplan.
 ## Was macht das Programm?
 
 **Schritt 1: Lehrgangskatalog**
-- Importiert alle Lehrgänge aus eprofvs
+- Importiert alle Lehrgänge aus e-profvs
 - Löst Voraussetzungs-IDs in Namen auf
 - Ergänzt G26.3-Untersuchungen automatisch
 - Setzt LFS-Kennzeichen (Landesfeuerwehrschule)
@@ -45,7 +45,7 @@ Python-Programm zum Import von Lehrgangsdaten von eprofvs nach fireplan.
 
 ### Schritt 1: Lehrgangskatalog
 
-| fireplan | eprofvs | Transformation |
+| fireplan | e-profvs | Transformation |
 |----------|---------|----------------|
 | LFS | LStandort | "Land" → "1", sonst "0" |
 | LehrgangsID | LehrgangID | Direkt |
@@ -55,7 +55,7 @@ Python-Programm zum Import von Lehrgangsdaten von eprofvs nach fireplan.
 
 ### Schritt 2: Absolvierte Lehrgänge
 
-| fireplan | eprofvs | Transformation |
+| fireplan | e-profvs | Transformation |
 |----------|---------|----------------|
 | PersonalNummer | FFUID | Direkt |
 | LehrgangsID | LehrgangID | Direkt |
